@@ -1,0 +1,56 @@
+.form{
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.field{
+  display:flex;
+  flex-direction:column;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+.field label{
+  font-weight: 650;
+  color: var(--text);
+}
+.field input, .field select{
+  padding: 10px 12px;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  background: var(--field-bg);
+  color: var(--text);
+  outline: none;
+}
+.field input:focus, .field select:focus{
+  border-color: rgba(var(--accent-rgb), .35);
+  box-shadow: 0 0 0 3px rgba(var(--accent-rgb), .12);
+}
+
+.hint{
+  color: var(--muted);
+  font-size: 12px;
+}
+.error{
+  min-height: 16px;
+  color: #ffb4b4;
+  font-size: 12px;
+}
+.row{
+  display:flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items:center;
+  margin-top: 10px;
+}
+.grid-2{
+  display:grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+
+/* Improve select readability (especially dark mode) */
+.field select option{
+  background: var(--panel);
+  color: var(--text);
+}

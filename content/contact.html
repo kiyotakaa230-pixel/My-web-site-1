@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+
+<html data-theme="dark" lang="fr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>TechDesk — Contact</title>
+<link href="../style/main.css" rel="stylesheet"/>
+<link href="../style/forms.css" rel="stylesheet"/>
+<link href="../style/responsive.css" rel="stylesheet"/>
+<script defer="" src="../javascript/app.js"></script>
+<script defer="" src="../javascript/validators.js"></script>
+<script defer="" src="../javascript/contact.js"></script>
+</head>
+<body>
+<header class="site-header">
+<div class="container header-row">
+<a class="brand" href="../index.html">
+<img alt="TechDesk" class="brand-logo" src="../images/logo-mark.svg"/>
+<span class="brand-name">TechDesk</span>
+</a>
+<div class="header-actions"><button aria-controls="primaryNav" aria-expanded="false" aria-label="Ouvrir le menu" class="icon-btn nav-toggle" id="navToggle" type="button">
+<svg aria-hidden="true" class="icon icon-menu" height="18" viewbox="0 0 24 24" width="18">
+<path d="M4 7h16v2H4V7zm0 8h16v2H4v-2zm0-4h16v2H4v-2z" fill="currentColor"></path>
+</svg>
+</button><nav class="nav" id="primaryNav">
+<a class="nav-link" data-nav="home" href="../index.html">Home</a>
+<a class="nav-link" data-nav="products" href="products.html">Boutique</a>
+<a class="nav-link" data-nav="about" href="about.html">About</a>
+<a class="nav-link" data-nav="contact" href="contact.html">Contact</a>
+<a class="nav-link" data-nav="signin" href="signin.html">Sign In</a>
+<a aria-label="Panier" class="nav-link nav-cart" data-nav="cart" href="cart.html">
+<span aria-hidden="true" class="cart-icon">
+<svg fill="none" height="18" viewbox="0 0 24 24" width="18" xmlns="http://www.w3.org/2000/svg">
+<path d="M6.2 6h15.2l-1.6 8.5a2 2 0 0 1-2 1.6H8.2a2 2 0 0 1-2-1.7L4.6 3.5H2.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+<circle cx="9" cy="20" fill="currentColor" r="1.5"></circle>
+<circle cx="18" cy="20" fill="currentColor" r="1.5"></circle>
+</svg>
+</span>
+<span class="badge badge-red" id="cartCount">0</span>
+</a>
+</nav><button aria-label="Changer le thème" class="icon-btn theme-toggle" id="themeToggle" type="button">
+<svg aria-hidden="true" class="icon icon-moon" height="18" viewbox="0 0 24 24" width="18">
+<path d="M21 14.5A8.5 8.5 0 0 1 9.5 3a6.5 6.5 0 1 0 11.5 11.5z" fill="currentColor"></path>
+</svg>
+<svg aria-hidden="true" class="icon icon-sun" height="18" viewbox="0 0 24 24" width="18">
+<path d="M12 18a6 6 0 1 1 0-12 6 6 0 0 1 0 12zm0-16h0v3h0V2zm0 17h0v3h0v-3zM4.22 5.64l2.12 2.12-2.12-2.12zm13.54 13.54 2.12 2.12-2.12-2.12zM2 12h3H2zm17 0h3-3zM4.22 18.36l2.12-2.12-2.12 2.12zm13.54-13.54 2.12-2.12-2.12 2.12z" fill="currentColor"></path>
+</svg>
+</button></div>
+</div>
+</header>
+<main class="section">
+<div class="container section-head">
+<h1>Contact</h1>
+</div>
+<div class="container">
+<form class="form card" id="contactForm" novalidate="">
+<div class="grid-2">
+<div class="field">
+<label for="contactName">Nom</label>
+<input id="contactName" name="name" required="" type="text"/>
+<small class="error" data-error-for="contactName"></small>
+</div>
+<div class="field">
+<label for="contactEmail">Email</label>
+<input id="contactEmail" name="email" required="" type="email"/>
+<small class="error" data-error-for="contactEmail"></small>
+</div>
+</div>
+<div class="field">
+<label for="contactMsg">Message</label>
+<textarea id="contactMsg" name="message" required="" rows="5"></textarea>
+<small class="error" data-error-for="contactMsg"></small>
+</div>
+<div class="row">
+<button class="btn btn-primary" type="submit">Envoyer</button>
+<a class="btn btn-outline" href="../index.html">Retour Home</a>
+</div>
+<p aria-live="polite" class="muted" id="contactInfo"></p>
+</form>
+</div>
+</main>
+<footer class="site-footer">
+    <div class="container footer-row">
+      <span>© <span id="year"></span> TechDesk</span>
+      <a class="link" href="../index.html">Accueil</a>
+    </div>
+  </footer>
+</body>
+</html>

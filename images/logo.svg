@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="64" viewBox="0 0 220 64" role="img" aria-label="TechDesque logo">
+  <g transform="translate(0,0)">
+    <g fill="none" stroke="#111827" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="10.5" y="30" width="33" height="16" rx="4"/>
+      <path d="M16 36h22M16 40h10M28 40h8"/>
+      <path d="M16 34h0.01M20 34h0.01M24 34h0.01M28 34h0.01M32 34h0.01M36 34h0.01"/>
+      <path d="M50.5 20c-4.7 0-8.5 3.8-8.5 8.5V41c0 4.7 3.8 8.5 8.5 8.5S59 45.7 59 41V28.5c0-4.7-3.8-8.5-8.5-8.5Z"/>
+      <path d="M50.5 20v9"/>
+      <path d="M33 24c5.5 0 9 3.6 9 8.2"/>
+      <path d="M31 24h4"/>
+    </g>
+    <g fill="#111827">
+      <circle cx="50.5" cy="30.5" r="1.2"/>
+      <text x="72" y="41" font-family="system-ui, -apple-system, Segoe UI, Roboto, Arial" font-size="22" font-weight="800" fill="#111827">TechDesque</text>
+    </g>
+  </g>
+</svg>
